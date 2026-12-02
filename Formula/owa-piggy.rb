@@ -3,8 +3,8 @@ class OwaPiggy < Formula
 
   desc "Get an Outlook/Graph access token without registering an Azure AD app"
   homepage "https://github.com/damsleth/owa-piggy"
-  url "https://github.com/damsleth/owa-piggy/archive/refs/tags/v1.8.0.tar.gz"
-  sha256 "48e41b5e3456caf991ba50655304700cdc7993aad1026b3e59207b4c16ac6fd5"
+  url "https://github.com/damsleth/owa-piggy/archive/refs/tags/v1.8.1.tar.gz"
+  sha256 "1173413f84433a5e881f9c878998f079695e7ea88c4998f759c06fc72b703496"
   license "MIT"
   head "https://github.com/damsleth/owa-piggy.git", branch: "main"
 

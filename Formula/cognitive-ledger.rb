@@ -3,8 +3,8 @@ class CognitiveLedger < Formula
 
   desc "File-based, hybrid markdown+embeddings memory system for AI agents"
   homepage "https://github.com/damsleth/cognitive-ledger"
-  url "https://github.com/damsleth/cognitive-ledger/archive/refs/tags/v0.13.0.tar.gz"
-  sha256 "f07cf58033e2b3b48ceb736e92bb1cadf107fc2aeb5d3508dc80b342c43312dc"
+  url "https://github.com/damsleth/cognitive-ledger/archive/refs/tags/v0.13.1.tar.gz"
+  sha256 "6faac22143c25175bc0cc36476cf5196da5cf7de57e01810ba490e23c1adbe42"
   license "MIT"
   head "https://github.com/damsleth/cognitive-ledger.git", branch: "main"
 
@@ -59,6 +59,6 @@ class CognitiveLedger < Formula
 
   test do
     assert_match "ledger", shell_output("#{bin}/ledger --help")
-    assert_match "0.13.0", shell_output("#{bin}/ledger --version")
+    assert_match "0.13.1", shell_output("#{bin}/ledger --version")
   end
 end
